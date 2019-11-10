@@ -1,0 +1,1 @@
+This calculator works by first asking you to select an operation, such as: add, subtract, divide or multiply, Then you input a number and another number to add etc.. After that it tells you the answer very quickly.
